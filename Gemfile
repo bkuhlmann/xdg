@@ -18,7 +18,7 @@ group :development do
 end
 
 group :test do
-  gem "refinements", "~> 14.0"
+  gem "refinements", "~> 15.0"
   gem "rspec", "~> 3.13"
 end
 
